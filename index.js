@@ -17,6 +17,28 @@ app.get('/login',(req,res)=>{
 }) 
 app.get('/logout',(req,res)=>{
     res.send('<h1> please logout</h1>') 
+}) 
+app.get('/jokes',(req,res)=>{
+    const jokes=[ 
+        { 
+            id:1,
+            title:'heheha',
+            content:'johny johny hehea'
+
+        },
+        {
+            id:2,
+            title:"don",
+            content:"eating sugar"
+        } ,
+        {
+            id:3,
+            title:"ohk",
+            content:"no no "
+        }
+    
+    ] 
+    res.send(jokes)
 })
 app.listen(port,()=>{  
     console.log(`Server is listening and working continuosly on port ${port}`)
@@ -24,3 +46,4 @@ app.listen(port,()=>{
 
 })   
 
+  
